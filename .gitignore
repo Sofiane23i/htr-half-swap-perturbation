@@ -1,0 +1,32 @@
+# Virtual environments
+characterperturbation/
+characterperturbation2/
+
+# Output (generated, not source)
+output_perturbed/
+
+# Images (large binary dataset)
+images/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Distribution / packaging
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
